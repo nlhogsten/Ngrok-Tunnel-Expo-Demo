@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Network Showcase",
+    "slug": "network-showcase",
+    "version": "1.0.0",
+    "scheme": "showcase",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "edgeToEdgeEnabled": true
+    }
+  }
+}

@@ -1,0 +1,12 @@
+version: 2
+
+# Copy to infra/tunnel/ngrok.yml if you want custom/reserved domains.
+# cp infra/tunnel/ngrok.template.yml infra/tunnel/ngrok.yml
+
+tunnels:
+  api:
+    proto: http
+    addr: 5101
+  auth:
+    proto: http
+    addr: 5102

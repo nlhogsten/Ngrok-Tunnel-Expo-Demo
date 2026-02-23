@@ -1,0 +1,20 @@
+{
+  "name": "network-showcase",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "install:root": "npm install",
+    "install:api": "npm --prefix server-api install",
+    "install:auth": "npm --prefix server-auth install",
+    "install:mobile": "npm --prefix mobile install",
+    "dev:api": "npm --prefix server-api run dev",
+    "dev:auth": "npm --prefix server-auth run dev",
+    "dev:mobile": "npm --prefix mobile run start",
+    "nginx:help": "cat infra/nginx/README.md",
+    "tunnel:start": "bash infra/tunnel/scripts/start-ngrok.sh",
+    "tunnel:stop": "bash infra/tunnel/scripts/stop-ngrok.sh",
+    "tunnel:print-env": "bash infra/tunnel/scripts/print-tunnel-env.sh",
+    "mode:local": "bash infra/tunnel/scripts/switch-env.sh root local && bash infra/tunnel/scripts/switch-env.sh mobile local",
+    "mode:tunnel": "bash infra/tunnel/scripts/switch-env.sh root tunnel && bash infra/tunnel/scripts/switch-env.sh mobile tunnel && bash infra/tunnel/scripts/apply-tunnel-env.sh"
+  }
+}
